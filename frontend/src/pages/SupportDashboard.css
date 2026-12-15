@@ -1,0 +1,440 @@
+.support-dashboard {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px;
+  color: #1f2937;
+}
+
+.support-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.support-heading h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.support-heading p {
+  color: #6b7280;
+  margin: 0;
+}
+
+.support-refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.support-refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.support-summary {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.support-refunds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.support-refund-card {
+  padding: 24px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.support-refund-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.support-order-label {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.support-refund-header h2 {
+  margin: 5px 0 0;
+  font-size: 20px;
+}
+
+.support-pending-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.support-refund-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.support-refund-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.support-refund-details > div > span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.support-refund-details strong {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.support-customer-reason {
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.support-customer-reason strong,
+.support-review-form label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.support-customer-reason p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.support-review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.support-review-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+}
+
+.support-review-form textarea:focus {
+  border-color: #1677ff;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+}
+
+.support-review-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.support-review-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.support-approve-button {
+  background: #16a34a;
+}
+
+.support-approve-button:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.support-reject-button {
+  background: #dc2626;
+}
+
+.support-reject-button:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.support-review-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.support-alert,
+.support-empty {
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.support-alert.error {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.support-alert.success {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.support-empty {
+  background: white;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+}
+
+.support-empty > span {
+  font-size: 32px;
+}
+
+.support-empty h3 {
+  color: #1f2937;
+  margin: 14px 0 8px;
+}
+
+@media (max-width: 700px) {
+  .support-dashboard {
+    padding: 20px 14px;
+  }
+
+  .support-heading h1 {
+    font-size: 23px;
+  }
+
+  .support-refund-details {
+    grid-template-columns: 1fr;
+  }
+
+  .support-refund-card {
+    padding: 16px;
+  }
+
+  .support-review-actions {
+    flex-direction: column;
+  }
+
+  .support-review-actions button {
+    width: 100%;
+  }
+}
+
+.support-overview {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.support-overview-card {
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.support-overview-card span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.support-overview-card strong {
+  font-size: 28px;
+}
+
+.support-section {
+  margin-top: 32px;
+}
+
+.support-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.support-section-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  margin: 0;
+}
+
+.support-section-heading > span {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.support-ticket-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.support-tickets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.support-ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.support-ticket-header h3 {
+  font-size: 17px;
+  margin: 6px 0 0;
+}
+
+.support-ticket-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.support-ticket-status,
+.support-ticket-priority {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.support-ticket-status.open {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.support-ticket-status.in_progress {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.support-ticket-status.resolved,
+.support-ticket-status.closed {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.support-ticket-priority.low {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.support-ticket-priority.medium {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.support-ticket-priority.high {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.support-ticket-priority.urgent {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.support-ticket-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.support-ticket-meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.support-ticket-meta span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.support-ticket-meta strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.support-ticket-id {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  color: #9ca3af;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .support-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .support-section-heading h2 {
+    font-size: 16px;
+  }
+
+  .support-ticket-header {
+    flex-direction: column;
+  }
+
+  .support-ticket-badges {
+    justify-content: flex-start;
+  }
+
+  .support-ticket-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .support-ticket-card {
+    padding: 16px;
+  }
+}
